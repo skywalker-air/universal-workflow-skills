@@ -1,0 +1,6 @@
+{
+  "name": "universal-workflow-skills",
+  "version": "0.1.0",
+  "description": "Reusable read-first workflows that turn recurring analysis and review tasks into structured Markdown outputs.",
+  "skills": "./skills/"
+}
